@@ -39,3 +39,7 @@ You are the product owner and Claude Code is the developer. You say what is need
 ## Author
 
 Alex, December 2026.
+
+## License
+
+Released under the [MIT License](LICENSE).
